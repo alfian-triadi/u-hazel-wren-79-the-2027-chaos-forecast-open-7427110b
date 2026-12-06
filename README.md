@@ -1,5 +1,9 @@
 # The 2027 Chaos Forecast Open
 
+[![The 2027 Chaos Forecast Open](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+[![Rank](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/alfian-triadi/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/rank.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+[![Reward](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/alfian-triadi/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/reward.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+
 Entry for the make.fun competition
 [The 2027 Chaos Forecast Open](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b).
 
